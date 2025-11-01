@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
+    <title>SATS | Register</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">SATS </a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="register.html">Register</a></li>
+        <li id="historyLink"><a href="history.html">History</a></li>
+        <li id="calendarLink"><a href="calendar.html">Calender</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="register.html" class="button-header btn btn-primary">Sign Up</a>
+      <a  id="loguot" href="index.html" class="button-header btn btn-primary">Loguot</a>
+    </nav>
+    <button class="toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main class="main-content">
+    <div class="container-custom">
+      <div class="page-header">
+        <h1 class="page-title">Student Registration</h1>
+        <p class="page-subtitle">Join SATS to start tracking your attendance </p>
+      </div>
+      
+      <div class="form-container">
+        <form id="registration-form">
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" class="form-input" placeholder="Enter your full name" required>
+            <span id="name-error" class="form-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="studentId" class="form-label">Student ID</label>
+            <input type="text" id="studentId" class="form-input" placeholder="Enter your student ID" required>
+            <span id="studentId-error" class="form-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" class="form-input" placeholder="Enter your email address" required>
+            <span id="email-error" class="form-error"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" class="form-input" placeholder="Create a password" required>
+            <span id="password-error" class="form-error"></span>
+          </div>
+
+          <p class="message-error"></p>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Register
+          </button>
+        </form>
+      </div>
+
+      <div class="logined"><i class="fas fa-check"></i> Registration successful!</div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container-custom">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3>SATS</h3>
+          <p>
+            Smart Attendance Tracking System .
+            Making attendance management easier and more efficient.
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <address>
+            <p>Email: sats@uni.edu</p>
+            <p>Phone: +123 456 7890</p>
+          </address>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Smart Attendance Tracking System (SATS). All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="navbar.js"></script>
+  <script src="register.js"></script>
+  <script src="footer.js"></script>
+</body>
+</html>

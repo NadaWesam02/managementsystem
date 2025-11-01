@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
+    <title>SATS | Contact</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">SATS </a>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a  href="register.html">Register</a></li>
+        <li id="historyLink"><a href="history.html">History</a></li>
+        <li id="calendarLink"><a href="calendar.html">Calendar</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+
+      <a href="register.html" class="button-header btn btn-primary">Sign Up</a>
+      <a  id="loguot" href="index.html" class="button-header btn btn-primary">Loguot</a>
+    </nav>
+    <button class="toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+
+
+
+  <main class="content-form">
+    <div class="container-custom">
+        <div class="page-header">
+          <h1 class="page-title">Contact Us</h1>
+          <p class="page-subtitle">Get in touch with the SATS support team</p>
+        </div>
+        
+        <div class="contact-container">
+          <!-- Contact Information -->
+          <div class="contact-info">
+            <h2>Contact Information</h2>
+            
+            <div class="info-section">
+              <h3>Address</h3>
+              <address>
+                SATS Support Office<br>
+              </address>
+            </div>
+            
+            <div class="info-section">
+              <h3>Email</h3>
+              <p>sats.support@uni.edu</p>
+              <p>technical.help@uni.edu</p>
+            </div>
+            
+            <div class="info-section">
+              <h3>Phone</h3>
+              <p>+123 456 7890 (Main Line)</p>
+              <p>+123 456 7891 (Technical Support)</p>
+            </div>
+            
+            <div class="info-section">
+              <h3>Office Hours</h3>
+              <p>Monday - Thursday: 8:00 AM - 5:00 PM</p>
+              <p>Friday: 8:00 AM - 3:00 PM</p>
+              <p>Saturday - Sunday: Closed</p>
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h2>Send us a Message</h2>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name <span style="color: #ef4444;">*</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required="">
+              </div>
+              
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address <span style="color: #ef4444;">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="Your email" required="">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <select id="subject" name="subject" class="form-input">
+                  <option value="">Select a subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="technical">Technical Support</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="message" class="form-label">Message <span style="color: #ef4444;">*</span></label>
+                <textarea id="message" name="message" class="form-input" placeholder="Your message" style="min-height: 150px; resize: vertical;" required=""></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+        
+        <!-- FAQ Section -->
+        <div class="faq-container">
+          <h2 class="faq-title">Frequently Asked Questions</h2>
+          
+          <div class="faq-grid">
+            <div class="card">
+              <h3 style="font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem;">How do I get a class code for check-in?</h3>
+              <p>Your instructor will provide a unique class code at the beginning of each session.</p>
+            </div>
+            
+            <div class="card">
+              <h3 style="font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem;">What if I forget my password?</h3>
+              <p>Please visit the SATS support office with your student ID card to reset your password.</p>
+            </div>
+            
+            <div class="card">
+              <h3 style="font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem;">Can I check in from anywhere?</h3>
+              <p>Yes, but the security question is designed to verify your presence in the classroom.</p>
+            </div>
+            
+            <div class="card">
+              <h3 style="font-size: 1.125rem; font-weight: 600; margin-bottom: 0.5rem;">How can I report an error in my attendance record?</h3>
+              <p>Please contact the SATS support team with details about the error, including the date and class code.</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+  </main>
+
+
+
+
+
+
+  <footer class="footer">
+    <div class="container-custom">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3>SATS</h3>
+          <p>
+            Smart Attendance Tracking System .
+            Making attendance management easier and more efficient.
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <address>
+            <p>Email: sats@uni.edu</p>
+            <p>Phone: +123 456 7890</p>
+          </address>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Smart Attendance Tracking System (SATS). All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="navbar.js"></script>
+  <script src="footer.js"></script>
+</body>
+</html>

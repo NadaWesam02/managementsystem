@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" href="assets/images/logo.png">
+    <title>SATS | Home</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo"> SATS </a>
+    <nav class="navbar">
+      <ul>
+        <li><a  class="active" href="index.html">Home</a></li>
+        <li><a  href="register.html">Register</a></li>
+        <li id="historyLink"><a href="history.html">History</a></li>
+        <li id="calendarLink"><a href="calendar.html">Calendar</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a  href="register.html" class="button-header btn btn-primary">Sign Up</a>
+      <a  id="loguot" href="index.html" class="button-header btn btn-primary">Loguot</a>
+    </nav>
+    <button class="toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <section class="landing">
+    <div class="container-custom">
+      <h1 class="hero-title">Smart Attendance Tracking System</h1>
+      <p class="hero-subtitle">
+        Streamline your attendance management with our innovative tracking system.
+      </p>
+      <div class="hero-buttons">
+        <a href="register.html" class="btn btn-primary buttons">Get Started</a>
+        <a href="#features-section" class="btn btn-secondary">Learn More</a>
+      </div>
+      <img class="hero-image" src="assets/images/landing.jpg" alt="landing" title="landing">
+    </div>
+  </section>
+
+  <section class="features-section" id="features-section">
+    <div class="container-custom">
+      <h2 class="features-title">How SATS Helps You</h2>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-check"></i></div>
+          <h3 class="feature-title">Easy Check-in</h3>
+          <p>
+            Check in to classes with a simple class code, making attendance tracking seamless and efficient.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-history"></i></div>
+          <h3 class="feature-title">Attendance History</h3>
+          <p>
+            View your complete attendance records and analytics to track your participation.
+          </p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+          <h3 class="feature-title">Calendar Integration</h3>
+          <p>
+            Visualize your attendance patterns with an interactive calendar view for better planning.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="benefits-section">
+    <div class="benefits-container">
+      <div class="benefits-content">
+        <h2 class="benefits-title">Benefits for Students &amp; Instructors</h2>
+        <ul class="benefits-list">
+          <li>Students can track their attendance patterns and identify areas for improvement.</li>
+          <li>Instructors save time by eliminating manual attendance tracking methods.</li>
+          <li>Smart security questions ensure authentic attendance records.</li>
+          <li>Historical data helps in analyzing attendance trends over time.</li>
+          <li>Calendar view provides a visual representation of attendance records.</li>
+        </ul>
+      </div>
+      <div class="benefits-image">
+        <img src="assets/images/benefits.jpg" alt="Students studying together">
+      </div>
+    </div>
+  </section>
+
+
+  <section class="cta-section">
+    <div class="container-custom">
+      <h2 class="cta-title">Ready to Simplify Attendance?</h2>
+      <p class="cta-subtitle">
+        Join SATS today and experience a smarter way to track your attendance .
+      </p>
+      <div class="cta-buttons">
+        <a href="register.html" class="btn btn-white buttons">Register Now</a>
+        <a href="contact.html" class="btn btn-outline">Contact Support</a>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container-custom">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3>SATS</h3>
+          <p>
+            Smart Attendance Tracking System  &amp; 
+            Making attendance management easier and more efficient.
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <address>
+            <p>Email: sats@uni.edu</p>
+            <p>Phone: +123 456 7890</p>
+          </address>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Smart Attendance Tracking System (SATS). All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="navbar.js"></script>
+  <script src="footer.js"></script>
+</body>
+</html>
